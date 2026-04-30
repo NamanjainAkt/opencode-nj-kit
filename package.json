@@ -1,0 +1,45 @@
+{
+  "name": "opencode-nj-kit",
+  "version": "0.1.0",
+  "description": "Drop-in skills, subagents, slash commands, and global AGENTS.md for OpenCode. 20 specialist agents, 37 skills, 10 slash commands.",
+  "keywords": [
+    "opencode",
+    "ai",
+    "agents",
+    "skills",
+    "claude",
+    "gemini",
+    "antigravity",
+    "developer-tools"
+  ],
+  "license": "MIT",
+  "author": "Naman Jain",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NamanjainAkt/opencode-nj-kit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/NamanjainAkt/opencode-nj-kit/issues"
+  },
+  "homepage": "https://github.com/NamanjainAkt/opencode-nj-kit#readme",
+  "type": "module",
+  "bin": {
+    "opencode-nj-kit": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin",
+    "template",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "prompts": "^2.4.2",
+    "picocolors": "^1.0.1"
+  },
+  "scripts": {
+    "start": "node ./bin/cli.mjs",
+    "test:dryrun": "node ./bin/cli.mjs --dry-run --yes"
+  }
+}
